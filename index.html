@@ -19,6 +19,8 @@
       --orange: #E65100;
       --orange-warm: #F57C00;
       --orange-soft: #FFF3E0;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1DA851;
       --bg-color: #F4F3F1;
       --card-bg: #FFFFFF;
       --text-main: #2C2623;
@@ -37,34 +39,39 @@
       background-color: var(--bg-color);
       color: var(--text-main);
       line-height: 1.5;
-      padding: 16px 12px 32px;
+      padding: 24px 12px 32px;
       direction: rtl;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
     .container {
       max-width: 500px;
+      width: 100%;
       margin: 0 auto;
     }
 
     /* Header */
     header {
       text-align: center;
-      margin-bottom: 18px;
+      margin-bottom: 22px;
     }
 
     .logo {
-      width: 96px;
-      height: 96px;
+      width: 104px;
+      height: 104px;
       border-radius: 50%;
       object-fit: cover;
       border: 4px solid var(--turquoise);
       box-shadow: 0 4px 12px rgba(109, 76, 65, 0.2);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       background-color: #FFFFFF;
     }
 
     h1 {
-      font-size: 1.85rem;
+      font-size: 1.9rem;
       font-weight: 800;
       color: var(--brown-dark);
       background-color: transparent;
@@ -77,295 +84,139 @@
       font-weight: 700;
       color: var(--orange);
       background-color: transparent;
+    }
+
+    /* Welcome Back Card */
+    .welcome-card {
+      background-color: var(--card-bg);
+      border-radius: 18px;
+      padding: 26px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      border-top: 5px solid var(--turquoise);
+      text-align: center;
+    }
+
+    .welcome-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background-color: var(--orange-soft);
+      color: var(--orange);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
       margin-bottom: 14px;
     }
 
-    /* Quick Links */
-    .quick-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .quick-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 14px;
-      border-radius: 999px;
-      text-decoration: none;
-      color: #FFFFFF;
-      font-weight: 700;
-      font-size: 0.9rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .quick-btn:active {
-      transform: scale(0.97);
-    }
-
-    .btn-turquoise {
-      background-color: var(--turquoise);
-    }
-
-    .btn-brown {
-      background-color: var(--brown);
-    }
-
-    .btn-orange {
-      background-color: var(--orange-warm);
-    }
-
-    /* General Info Strip */
-    .info-banner {
-      background-color: var(--card-bg);
-      border-radius: 14px;
-      padding: 12px 14px;
-      margin-bottom: 16px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-      border-right: 4px solid var(--orange-warm);
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      font-size: 0.92rem;
-    }
-
-    .info-banner-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .info-banner-row i {
-      width: 18px;
-      text-align: center;
-      color: var(--turquoise);
-    }
-
-    /* Day Cards & Sections */
-    .day-card {
-      background-color: var(--card-bg);
-      border-radius: 16px;
-      padding: 16px;
-      margin-bottom: 16px;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
-      border-top: 5px solid var(--turquoise);
-    }
-
-    .day-card.accent-brown {
-      border-top-color: var(--brown);
-    }
-
-    .day-card.accent-orange {
-      border-top-color: var(--orange-warm);
-    }
-
-    .day-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 1.2rem;
+    .welcome-message {
+      font-size: 1.65rem;
       font-weight: 800;
       color: var(--brown-dark);
-      margin-bottom: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border-light);
+      line-height: 1.35;
     }
 
-    .day-header i {
-      color: var(--orange);
-    }
-
-    /* Smart Accordion (<details> & <summary>) */
-    details {
-      background-color: #FAF9F8;
-      border: 1px solid var(--border-light);
-      border-radius: 11px;
-      margin-bottom: 9px;
-      overflow: hidden;
-    }
-
-    details:last-child {
-      margin-bottom: 0;
-    }
-
-    summary {
-      list-style: none;
-      cursor: pointer;
-      padding: 11px 13px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 0.98rem;
-      color: var(--text-main);
-      user-select: none;
-    }
-
-    summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .summary-main {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      flex: 1;
-    }
-
-    .time-badge {
-      background-color: var(--turquoise-soft);
+    .welcome-message span {
+      display: block;
       color: var(--turquoise-dark);
-      font-weight: 800;
-      font-size: 0.85rem;
-      padding: 2px 8px;
-      border-radius: 6px;
-      white-space: nowrap;
+      margin-top: 6px;
     }
 
-    .time-badge.orange {
-      background-color: var(--orange-soft);
-      color: var(--orange);
+    /* Feedback Card */
+    .feedback-card {
+      background-color: var(--card-bg);
+      border-radius: 18px;
+      padding: 20px 18px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      border-top: 5px solid var(--orange-warm);
     }
 
-    .time-badge.brown {
-      background-color: var(--brown-soft);
-      color: var(--brown-dark);
-    }
-
-    summary .fa-chevron-down {
-      color: var(--brown);
-      font-size: 0.85rem;
-      transition: transform 0.25s ease;
-      flex-shrink: 0;
-    }
-
-    details[open] > summary {
-      background-color: var(--turquoise-soft);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    details[open] > summary .fa-chevron-down {
-      transform: rotate(180deg);
-    }
-
-    .details-content {
-      padding: 11px 13px;
-      background-color: #FFFFFF;
+    .feedback-title {
       display: flex;
-      flex-direction: column;
+      align-items: center;
       gap: 8px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--brown-dark);
+      margin-bottom: 6px;
     }
 
-    .info-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
+    .feedback-title i {
+      color: var(--orange);
+    }
+
+    .feedback-desc {
       font-size: 0.92rem;
-      color: var(--text-main);
-    }
-
-    .info-row i {
-      width: 18px;
-      text-align: center;
-      margin-top: 3px;
-      color: var(--turquoise);
-      flex-shrink: 0;
-    }
-
-    .info-row i.icon-orange {
-      color: var(--orange);
-    }
-
-    .info-row i.icon-brown {
-      color: var(--brown);
-    }
-
-    .nav-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background-color: var(--orange-soft);
-      color: var(--orange);
-      font-weight: 700;
-      text-decoration: none;
-      padding: 3px 10px;
-      border-radius: 7px;
-      border: 1px solid rgba(230, 81, 0, 0.25);
-    }
-
-    .nav-link.turquoise {
-      background-color: var(--turquoise-soft);
-      color: var(--turquoise-dark);
-      border-color: rgba(0, 137, 123, 0.25);
-    }
-
-    /* Transit Cost Table */
-    .cost-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-      margin-top: 4px;
-    }
-
-    .cost-table th {
-      background-color: var(--brown);
-      color: #FFFFFF;
-      font-weight: 700;
-      padding: 9px 8px;
-      text-align: right;
-    }
-
-    .cost-table th:first-child {
-      border-top-right-radius: 8px;
-    }
-
-    .cost-table th:last-child {
-      border-top-left-radius: 8px;
-    }
-
-    .cost-table td {
-      padding: 9px 8px;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .cost-table tr:nth-child(even) td {
-      background-color: #FAF9F8;
-    }
-
-    .cost-table tr:last-child td {
-      border-bottom: none;
-    }
-
-    .price-eur {
-      font-weight: 700;
-      color: var(--turquoise-dark);
-      white-space: nowrap;
-    }
-
-    .price-ils {
-      font-weight: 600;
-      color: var(--orange);
-      white-space: nowrap;
-    }
-
-    .table-note {
-      margin-top: 8px;
-      font-size: 0.82rem;
       color: var(--text-muted);
-      display: flex;
+      margin-bottom: 12px;
+    }
+
+    .feedback-textarea {
+      width: 100%;
+      min-height: 115px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-light);
+      background-color: #FAF9F8;
+      font-family: 'Assistant', sans-serif;
+      font-size: 1rem;
+      color: var(--text-main);
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+      margin-bottom: 12px;
+    }
+
+    .feedback-textarea:focus {
+      border-color: var(--turquoise);
+      background-color: #FFFFFF;
+    }
+
+    .error-msg {
+      display: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--orange);
+      margin-bottom: 10px;
+    }
+
+    .whatsapp-btn {
+      width: 100%;
+      display: inline-flex;
       align-items: center;
-      gap: 6px;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 999px;
+      background-color: var(--turquoise);
+      color: #FFFFFF;
+      font-family: 'Assistant', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(0, 137, 123, 0.28);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: var(--turquoise-dark);
+    }
+
+    .whatsapp-btn:active {
+      transform: scale(0.98);
+    }
+
+    .whatsapp-btn i {
+      font-size: 1.25rem;
     }
 
     /* Footer */
     footer {
       text-align: center;
-      margin-top: 22px;
+      margin-top: 24px;
       padding-top: 14px;
       border-top: 1px solid var(--border-light);
     }
@@ -390,425 +241,34 @@
       <img src="1.jpg" alt="Logo" class="logo">
       <h1>לימור ויוסי בונציה</h1>
       <div class="subtitle">חוגגים 20 שנות נישואין</div>
-
-      <div class="quick-links">
-        <a href="https://www.accuweather.com/en/it/venice/216711/weather-forecast/216711" target="_blank" class="quick-btn btn-turquoise">
-          <i class="fas fa-cloud-sun"></i> תחזית
-        </a>
-        <a href="https://maps.app.goo.gl/6UQrAhsgkAzMXh9k8" target="_blank" class="quick-btn btn-brown">
-          <i class="fas fa-bed"></i> לינה
-        </a>
-        <a href="https://maps.app.goo.gl/mPGyoi64nethHwf99" target="_blank" class="quick-btn btn-orange">
-          <i class="fas fa-shopping-cart"></i> סופר
-        </a>
-        <a href="https://maps.app.goo.gl/gGaCE8ZV5c2jFBgR9" target="_blank" class="quick-btn btn-turquoise">
-          <i class="fas fa-synagogue"></i> בית חב"ד
-        </a>
-      </div>
     </header>
 
-    <!-- Essential Trip Info -->
-    <div class="info-banner">
-      <div class="info-banner-row">
-        <i class="fas fa-sun"></i>
-        <span><strong>שעת שקיעה:</strong> 16:30</span>
+    <!-- Welcome Back Message -->
+    <section class="welcome-card">
+      <div class="welcome-icon">
+        <i class="fas fa-heart"></i>
       </div>
-      <div class="info-banner-row">
-        <i class="fas fa-coins"></i>
-        <span><strong>שער מט"ח:</strong> 1 יורו = 3.55 ש"ח</span>
+      <div class="welcome-message">
+        איזה כיף שנהניתם!
+        <span>נתראה בטיול הבא, הדס</span>
       </div>
-      <div class="info-banner-row">
-        <i class="fas fa-mobile-alt"></i>
-        <span><strong>אפליקציות חשובה:</strong> AVM Venezia Official App</span>
-      </div>
-    </div>
-
-    <!-- Thursday 3/12 -->
-    <section class="day-card">
-      <div class="day-header">
-        <i class="fas fa-calendar-day"></i>
-        <span>יום חמישי 3/12 - נחיתה והיכרות העיר</span>
-      </div>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge">03:30</span>
-            <span>הגעה לשדה, טרמינל 3</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-plane-departure"></i>
-            <span>התייצבות בשדה התעופה בן גוריון, טרמינל 3</span>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge">06:25</span>
-            <span>המראה לונציה</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-plane"></i>
-            <span>טיסת בוקר מישראל לונציה</span>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge">09:15</span>
-            <span>נחיתה בונציה</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-plane-arrival"></i>
-            <span>נחיתה בשדה התעופה מרקו פולו, ביקורת דרכונים ואיסוף כבודה</span>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge orange">10:20</span>
-            <span>אוטובוס משדה התעופה לונציה (קו 35)</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-bus"></i>
-            <span>קו 35 מהתחנה ביציאה משדה התעופה, פעם ב-30 דק', נסיעה של כ-20 דק'</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-euro-sign icon-orange"></i>
-            <span>עלות: 12 יורו לאחד (42.6 ש"ח)</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-ticket-alt"></i>
-            <a href="https://webticketing.atvo.it/app/#/purchase/fromto?departureCode=67000&arrivalCode=59700&variantCode=ECOMM" target="_blank" class="nav-link">
-              קישור לרכישה מראש <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-clock icon-brown"></i>
-            <a href="https://www.atvo.it/assets/bus_routes/035_01.02.26-.pdf" target="_blank" class="nav-link turquoise">
-              לוחות הזמנים של האוטובוס <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge brown">11:00</span>
-            <span>הגעה למקום הלינה</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-suitcase-rolling icon-brown"></i>
-            <span>ניתן להשאיר את המזוודות במקום (ללא התחייבות)</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-map-marker-alt icon-orange"></i>
-            <a href="https://maps.app.goo.gl/6UQrAhsgkAzMXh9k8" target="_blank" class="nav-link">
-              מיקום הדירה <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-info-circle"></i>
-            <a href="https://smarthomesvenice.my.canva.site/inglese-antichi/#page-0" target="_blank" class="nav-link turquoise">
-              מידע נוסף על הדירה ועל ונציה <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
     </section>
 
-    <!-- Friday 4/12 -->
-    <section class="day-card accent-orange">
-      <div class="day-header">
-        <i class="fas fa-menorah"></i>
-        <span>יום שישי 4/12</span>
+    <!-- Feedback Box to WhatsApp -->
+    <section class="feedback-card">
+      <div class="feedback-title">
+        <i class="fas fa-comment-dots"></i>
+        <span>איך היה הטיול? אשמח לשמוע!</span>
       </div>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge orange">יום שלם</span>
-            <span>טיול בעיר או באיים הסמוכים</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-ship"></i>
-            <span>טיול בעיר או באיים הסמוכים (מוראנו ובוראנו)</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-menorah icon-orange"></i>
-            <span><strong>נר ראשון של חנוכה</strong> (שקיעה: 16:30)</span>
-          </div>
-        </div>
-      </details>
-    </section>
-
-    <!-- Saturday 5/12 -->
-    <section class="day-card accent-brown">
-      <div class="day-header">
-        <i class="fas fa-star-of-david"></i>
-        <span>שבת 5/12</span>
+      <p class="feedback-desc">כתבו כאן כמה מילים על החוויה והשירות, והתגובה תישלח ישירות אליי לוואטסאפ:</p>
+      <textarea id="feedbackInput" class="feedback-textarea" placeholder="הקלידו כאן את חוות הדעת שלכם..."></textarea>
+      <div id="errorMsg" class="error-msg">
+        <i class="fas fa-exclamation-circle"></i> אנא הקלידו חוות דעת קצרה לפני השליחה
       </div>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge brown">שבת</span>
-            <span>שבת שלום!</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-synagogue icon-brown"></i>
-            <span>שבת שלום בונציה!</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-map-marker-alt icon-orange"></i>
-            <a href="https://maps.app.goo.gl/gGaCE8ZV5c2jFBgR9" target="_blank" class="nav-link">
-              ניווט לבית חב"ד <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
-    </section>
-
-    <!-- Sunday 6/12 -->
-    <section class="day-card">
-      <div class="day-header">
-        <i class="fas fa-plane-departure"></i>
-        <span>יום ראשון 6/12</span>
-      </div>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge orange">07:50</span>
-            <span>אוטובוס מפיאצלה רומא לשדה התעופה</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-bus"></i>
-            <span>יציאה מפיאצלה רומא (Piazzale Roma) לכיוון שדה התעופה</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-ticket-alt"></i>
-            <a href="https://webticketing.atvo.it/app/#/purchase/fromto?departureCode=67000&arrivalCode=59700&variantCode=ECOMM" target="_blank" class="nav-link">
-              קישור לרכישה מראש <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-clock icon-brown"></i>
-            <a href="https://www.atvo.it/assets/bus_routes/035_01.02.26-.pdf" target="_blank" class="nav-link turquoise">
-              לוחות הזמנים של האוטובוס <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge">08:10</span>
-            <span>הגעה לשדה מרקו פולו</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-passport"></i>
-            <span>הגעה לשדה התעופה מרקו פולו ובידוק לטיסה</span>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge">10:30</span>
-            <span>המראה מונציה לישראל</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-plane"></i>
-            <span>טיסת חזור מונציה לישראל</span>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge brown">15:00</span>
-            <span>ברוכים השבים - חנוכה שמח!</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-heart icon-orange"></i>
-            <span>נחיתה בארץ - חנוכה שמח!</span>
-          </div>
-        </div>
-      </details>
-    </section>
-
-    <!-- Kosher Restaurants -->
-    <section class="day-card accent-orange">
-      <div class="day-header">
-        <i class="fas fa-utensils"></i>
-        <span>מסעדות כשרות בונציה</span>
-      </div>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge">חלבי</span>
-            <span>מאפיית גם גם</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-certificate icon-brown"></i>
-            <span><strong>כשרות:</strong> חב"ד</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-clock"></i>
-            <span><strong>שעות פתיחה:</strong> <span dir="ltr">08:00 - 18:00</span></span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-map-marker-alt icon-orange"></i>
-            <a href="https://maps.app.goo.gl/NbkYXJjoMTZrMW5Y6" target="_blank" class="nav-link">
-              ניווט למיקום <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge orange">בשרי</span>
-            <span>גם גם בשרית</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-certificate icon-brown"></i>
-            <span><strong>כשרות:</strong> חב"ד</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-clock"></i>
-            <span><strong>שעות פתיחה:</strong> <span dir="ltr">12:00 - 22:00</span></span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-map-marker-alt icon-orange"></i>
-            <a href="https://maps.app.goo.gl/Rn4GJDqMjq271pdy6" target="_blank" class="nav-link">
-              ניווט למיקום <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary>
-          <div class="summary-main">
-            <span class="time-badge brown">בשרי</span>
-            <span>באגטו בשרית</span>
-          </div>
-          <i class="fas fa-chevron-down"></i>
-        </summary>
-        <div class="details-content">
-          <div class="info-row">
-            <i class="fas fa-certificate icon-brown"></i>
-            <span><strong>כשרות:</strong> רבנות איטליה גלאט</span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-clock"></i>
-            <span><strong>שעות פתיחה:</strong> <span dir="ltr">11:30 - 23:00</span></span>
-          </div>
-          <div class="info-row">
-            <i class="fas fa-map-marker-alt icon-orange"></i>
-            <a href="https://maps.app.goo.gl/V3n9ABekEkw7QaLt7" target="_blank" class="nav-link">
-              ניווט למיקום <i class="fas fa-external-link-alt"></i>
-            </a>
-          </div>
-        </div>
-      </details>
-    </section>
-
-    <!-- Maritime Public Transit Costs Table -->
-    <section class="day-card accent-brown">
-      <div class="day-header">
-        <i class="fas fa-ship"></i>
-        <span>עלויות תח"צ ימית בונציה</span>
-      </div>
-
-      <table class="cost-table">
-        <thead>
-          <tr>
-            <th>סוג כרטיס (ליחיד)</th>
-            <th>עלות ביורו</th>
-            <th>עלות בש"ח</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>נסיעה בודדת</td>
-            <td class="price-eur">9.50 €</td>
-            <td class="price-ils">33.7 ₪</td>
-          </tr>
-          <tr>
-            <td>חופשי יומי 24 שעות</td>
-            <td class="price-eur">25.00 €</td>
-            <td class="price-ils">88.8 ₪</td>
-          </tr>
-          <tr>
-            <td>חופשי 48 שעות</td>
-            <td class="price-eur">35.00 €</td>
-            <td class="price-ils">124.3 ₪</td>
-          </tr>
-          <tr>
-            <td>חופשי 72 שעות</td>
-            <td class="price-eur">45.00 €</td>
-            <td class="price-ils">159.8 ₪</td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="table-note">
-        <i class="fas fa-info-circle"></i>
-        <span>רכישה ותיקוף דרך אפליקציית AVM Venezia Official App (חובה לתקף לפני כל עלייה לסירה).</span>
-      </div>
+      <button type="button" class="whatsapp-btn" onclick="sendFeedback()">
+        <i class="fab fa-whatsapp"></i>
+        <span>שליחת חוות דעת לוואטסאפ</span>
+      </button>
     </section>
 
     <!-- Footer -->
@@ -817,5 +277,26 @@
       <div class="footer-sub">אין להעביר ללא אישור מפורש. העובר על כך עובר על גזל לפי דין תורה וחוקי המקום</div>
     </footer>
   </div>
+
+  <script>
+    function sendFeedback() {
+      const input = document.getElementById('feedbackInput');
+      const errorMsg = document.getElementById('errorMsg');
+      const text = input.value.trim();
+
+      if (!text) {
+        errorMsg.style.display = 'block';
+        input.focus();
+        return;
+      }
+
+      errorMsg.style.display = 'none';
+      const header = "היי הדס! חוות דעת מהטיול שלנו בונציה (לימור ויוסי):\n\n";
+      const fullMessage = encodeURIComponent(header + text);
+      const whatsappUrl = "https://wa.me/972505685356?text=" + fullMessage;
+
+      window.open(whatsappUrl, "_blank");
+    }
+  </script>
 </body>
 </html>
